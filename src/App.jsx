@@ -5,7 +5,7 @@ import AddJobForm from './AddJobForm'
 const API_URL = 'https://careercue-l21f.onrender.com/api/jobs'
 
 function App() {
-  const [jobs, setJobs] = useState([]
+  const [jobs, setJobs] = useState([])
   const [error, setError] = useState('')
   const [showForm, setShowForm] = useState(false)
   const [editingJob, setEditingJob] = useState(null)
