@@ -2,10 +2,10 @@ import { useEffect, useState } from 'react'
 import './App.css'
 import AddJobForm from './AddJobForm'
 
-const API_URL = 'http://localhost:8080/api/jobs'
+const API_URL = 'https://careercue-l21f.onrender.com/api/jobs'
 
 function App() {
-  const [jobs, setJobs] = useState([])
+  const [jobs, setJobs] = useState([]
   const [error, setError] = useState('')
   const [showForm, setShowForm] = useState(false)
   const [editingJob, setEditingJob] = useState(null)
